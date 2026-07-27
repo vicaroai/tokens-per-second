@@ -8,30 +8,30 @@ honest and comparable over time.
 ### 📊 [**View the interactive dashboard →**](https://vicaroai.github.io/tokens-per-second/)
 
 <!-- BENCHMARK:BEGIN -->
-_Last updated: **2026-07-20** (2026-W30) · prompt capped at 512 output tokens · median of 5 runs._
+_Last updated: **2026-07-27** (2026-W31) · prompt capped at 512 output tokens · median of 5 runs._
 
 | Rank | Provider | Model | Tokens/sec | TTFT (ms) | Reasoning | Output tokens | Run cost | Runs |
 |-----:|----------|-------|-----------:|----------:|-----------|--------------:|---------:|:----:|
-| 1 | gemini | `gemini-3.1-flash-lite` | **249.5** | 310 | off | 508 | $0.0046 | 5/5 |
-| 2 | crusoe | `zai/GLM-5.2` | **226.8** | 251 | off | 512 | $0.0138 | 5/5 |
-| 3 | openai | `gpt-5-nano` | **163.1** | 420 | minimal ⚠️ | 512 | $0.0012 | 5/5 |
-| 4 | gemini | `gemini-3.5-flash` | **158.5** | 569 | off | 508 | $0.0277 | 5/5 |
-| 5 | openai | `gpt-5.6-luna` | **149.4** | 581 | off | 512 | $0.0186 | 5/5 |
-| 6 | fireworks | `accounts/fireworks/models/minimax-m3` | **143.3** | 490 | off | 512 | $0.0039 | 5/5 |
-| 7 | openai | `gpt-5.4-nano` | **135.7** | 284 | off | 512 | $0.0039 | 5/5 |
-| 8 | openai | `gpt-5.4-mini` | **129.6** | 347 | off | 512 | $0.0140 | 5/5 |
-| 9 | openai | `gpt-5.6-terra` | **105.0** | 379 | off | 512 | $0.0465 | 5/5 |
-| 10 | anthropic | `claude-haiku-4-5-20251001` | **102.2** | 1254 | off | 512 | $0.0156 | 5/5 |
-| 11 | anthropic | `claude-sonnet-5` | **93.3** | 1071 | off | 512 | $0.0313 | 5/5 |
-| 12 | fireworks | `accounts/fireworks/models/kimi-k2p6` | **86.4** | 259 | off | 512 | $0.0125 | 5/5 |
-| 13 | crusoe | `deepseek-ai/DeepSeek-V4-Pro` | **73.2** | 435 | off | 512 | $0.0110 | 5/5 |
-| 14 | fireworks | `accounts/fireworks/models/glm-5p2` | **65.4** | 359 | off | 512 | $0.0138 | 5/5 |
-| 15 | fireworks | `accounts/fireworks/models/deepseek-v4-pro` | **65.1** | 382 | off | 512 | $0.0110 | 5/5 |
-| 16 | anthropic | `claude-opus-4-8` | **62.9** | 1292 | off | 512 | $0.0782 | 5/5 |
-| 17 | openai | `gpt-5.5` | **62.3** | 547 | off | 512 | $0.0931 | 5/5 |
-| 18 | deepseek | `deepseek-v4-pro` | **57.5** | 826 | off | 512 | $0.0027 | 5/5 |
-| 19 | openai | `gpt-5.6-sol` | **52.3** | 1232 | off | 512 | $0.0931 | 5/5 |
-| 20 | gemini | `gemini-3.1-pro-preview` | **3.9** | 5275 | low ⚠️ | 21 | $0.0018 | 5/5 |
+| 1 | gemini | `gemini-3.1-flash-lite` | **219.4** | 539 | off | 508 | $0.0046 | 5/5 |
+| 2 | gemini | `gemini-3.5-flash` | **186.9** | 354 | off | 508 | $0.0277 | 5/5 |
+| 3 | crusoe | `zai/GLM-5.2` | **181.7** | 334 | off | 512 | $0.0138 | 5/5 |
+| 4 | openai | `gpt-5.6-luna` | **155.0** | 644 | off | 512 | $0.0186 | 5/5 |
+| 5 | fireworks | `accounts/fireworks/models/minimax-m3` | **142.1** | 474 | off | 512 | $0.0039 | 5/5 |
+| 6 | openai | `gpt-5.4-nano` | **141.1** | 268 | off | 512 | $0.0039 | 5/5 |
+| 7 | openai | `gpt-5.4-mini` | **128.3** | 483 | off | 512 | $0.0140 | 5/5 |
+| 8 | openai | `gpt-5-nano` | **119.1** | 530 | minimal ⚠️ | 512 | $0.0012 | 5/5 |
+| 9 | anthropic | `claude-haiku-4-5-20251001` | **101.1** | 656 | off | 512 | $0.0156 | 5/5 |
+| 10 | openai | `gpt-5.6-terra` | **97.6** | 507 | off | 512 | $0.0465 | 5/5 |
+| 11 | anthropic | `claude-sonnet-5` | **75.6** | 1962 | off | 512 | $0.0313 | 5/5 |
+| 12 | crusoe | `deepseek-ai/DeepSeek-V4-Pro` | **75.0** | 392 | off | 512 | $0.0110 | 5/5 |
+| 13 | fireworks | `accounts/fireworks/models/kimi-k2p6` | **70.3** | 173 | off | 512 | $0.0125 | 5/5 |
+| 14 | openai | `gpt-5.6-sol` | **65.2** | 986 | off | 512 | $0.0931 | 5/5 |
+| 15 | anthropic | `claude-opus-4-8` | **65.1** | 902 | off | 512 | $0.0782 | 5/5 |
+| 16 | fireworks | `accounts/fireworks/models/deepseek-v4-pro` | **61.4** | 902 | off | 512 | $0.0110 | 5/5 |
+| 17 | openai | `gpt-5.5` | **59.5** | 751 | off | 512 | $0.0931 | 5/5 |
+| 18 | deepseek | `deepseek-v4-pro` | **57.7** | 880 | off | 512 | $0.0027 | 5/5 |
+| 19 | fireworks | `accounts/fireworks/models/glm-5p2` | **53.2** | 392 | off | 512 | $0.0138 | 5/5 |
+| 20 | gemini | `gemini-3.1-pro-preview` | **3.4** | 5870 | low ⚠️ | 20 | $0.0018 | 5/5 |
 
 _Total cost of this run: **$0.4983**._
 

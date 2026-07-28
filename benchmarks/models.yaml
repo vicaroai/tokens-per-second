@@ -91,6 +91,11 @@ providers:
       # confirmed against Fireworks' actual billing.
       - name: accounts/fireworks/models/kimi-k2p6
         price: { input_per_m: 0.95, output_per_m: 4.00 }
+      # Kimi K3 — served serverless (not in this account's GET /v1/models list,
+      # but requests resolve; slug + reasoning-off verified live). Price per
+      # Fireworks' published rate (cached input is $0.30, not modeled here).
+      - name: accounts/fireworks/models/kimi-k3
+        price: { input_per_m: 3.00, output_per_m: 15.00 }
 
   - id: gemini
     # Google Gemini via its OpenAI-compatible endpoint (streaming + usage +

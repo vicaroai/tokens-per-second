@@ -8,33 +8,33 @@ honest and comparable over time.
 ### 📊 [**View the interactive dashboard →**](https://vicaroai.github.io/tokens-per-second/)
 
 <!-- BENCHMARK:BEGIN -->
-_Last updated: **2026-07-28** (2026-W31) · prompt capped at 512 output tokens · median of 5 runs._
+_Last updated: **2026-08-03** (2026-W32) · prompt capped at 512 output tokens · median of 5 runs._
 
 | Rank | Provider | Model | Tokens/sec | TTFT (ms) | Reasoning | Output tokens | Run cost | Runs |
 |-----:|----------|-------|-----------:|----------:|-----------|--------------:|---------:|:----:|
-| 1 | gemini | `gemini-3.1-flash-lite` | **223.2** | 459 | off | 508 | $0.0046 | 5/5 |
-| 2 | crusoe | `zai/GLM-5.2` | **150.5** | 371 | off | 512 | $0.0138 | 5/5 |
-| 3 | gemini | `gemini-3.5-flash` | **148.0** | 798 | off | 508 | $0.0277 | 5/5 |
-| 4 | fireworks | `accounts/fireworks/models/minimax-m3` | **140.0** | 419 | off | 512 | $0.0039 | 5/5 |
-| 5 | openai | `gpt-5-nano` | **127.2** | 601 | minimal ⚠️ | 512 | $0.0012 | 5/5 |
-| 6 | openai | `gpt-5.4-nano` | **126.5** | 344 | off | 512 | $0.0039 | 5/5 |
-| 7 | openai | `gpt-5.6-luna` | **126.3** | 959 | off | 512 | $0.0186 | 5/5 |
-| 8 | openai | `gpt-5.4-mini` | **115.9** | 422 | off | 512 | $0.0140 | 5/5 |
-| 9 | anthropic | `claude-haiku-4-5-20251001` | **99.8** | 560 | off | 512 | $0.0156 | 5/5 |
-| 10 | openai | `gpt-5.6-terra` | **96.7** | 594 | off | 512 | $0.0465 | 5/5 |
-| 11 | fireworks | `accounts/fireworks/models/deepseek-v4-pro` | **85.2** | 1202 | off | 512 | $0.0110 | 5/5 |
-| 12 | fireworks | `accounts/fireworks/models/glm-5p2` | **84.5** | 344 | off | 512 | $0.0138 | 5/5 |
-| 13 | anthropic | `claude-sonnet-5` | **73.5** | 1833 | off | 512 | $0.0313 | 5/5 |
-| 14 | anthropic | `claude-opus-4-8` | **67.7** | 1023 | off | 512 | $0.0782 | 5/5 |
-| 15 | fireworks | `accounts/fireworks/models/kimi-k2p6` | **67.7** | 262 | off | 512 | $0.0125 | 5/5 |
-| 16 | openai | `gpt-5.5` | **66.0** | 815 | off | 512 | $0.0931 | 5/5 |
-| 17 | openai | `gpt-5.6-sol` | **61.6** | 672 | off | 512 | $0.0931 | 5/5 |
-| 18 | deepseek | `deepseek-v4-pro` | **55.6** | 901 | off | 512 | $0.0027 | 5/5 |
-| 19 | fireworks | `accounts/fireworks/models/kimi-k3` | **47.6** | 590 | off | 512 | $0.0469 | 5/5 |
-| 20 | crusoe | `deepseek-ai/DeepSeek-V4-Pro` | **9.2** | 29171 | off | 512 | $0.0037 | 1/5 |
-| 21 | gemini | `gemini-3.1-pro-preview` | **3.3** | 6113 | low ⚠️ | 20 | $0.0018 | 5/5 |
+| 1 | gemini | `gemini-3.1-flash-lite` | **239.2** | 411 | off | 508 | $0.0046 | 5/5 |
+| 2 | gemini | `gemini-3.5-flash` | **180.4** | 503 | off | 508 | $0.0277 | 5/5 |
+| 3 | openai | `gpt-5.4-mini` | **150.9** | 446 | off | 512 | $0.0140 | 5/5 |
+| 4 | openai | `gpt-5.4-nano` | **133.4** | 261 | off | 512 | $0.0039 | 5/5 |
+| 5 | fireworks | `accounts/fireworks/models/minimax-m3` | **127.3** | 946 | off | 512 | $0.0039 | 5/5 |
+| 6 | openai | `gpt-5-nano` | **115.1** | 529 | minimal ⚠️ | 512 | $0.0012 | 5/5 |
+| 7 | openai | `gpt-5.6-luna` | **109.0** | 592 | off | 512 | $0.0186 | 5/5 |
+| 8 | anthropic | `claude-haiku-4-5-20251001` | **107.8** | 724 | off | 512 | $0.0156 | 5/5 |
+| 9 | openai | `gpt-5.6-terra` | **96.3** | 668 | off | 512 | $0.0465 | 5/5 |
+| 10 | crusoe | `zai/GLM-5.2` | **91.7** | 401 | off | 512 | $0.0138 | 5/5 |
+| 11 | crusoe | `deepseek-ai/DeepSeek-V4-Pro` | **74.4** | 351 | off | 512 | $0.0110 | 5/5 |
+| 12 | anthropic | `claude-sonnet-5` | **71.8** | 1865 | off | 512 | $0.0313 | 5/5 |
+| 13 | anthropic | `claude-opus-4-8` | **69.6** | 931 | off | 512 | $0.0782 | 5/5 |
+| 14 | fireworks | `accounts/fireworks/models/glm-5p2` | **65.9** | 221 | off | 512 | $0.0138 | 5/5 |
+| 15 | fireworks | `accounts/fireworks/models/kimi-k3` | **63.0** | 1667 | off | 512 | $0.0469 | 5/5 |
+| 16 | openai | `gpt-5.6-sol` | **61.1** | 1087 | off | 512 | $0.0931 | 5/5 |
+| 17 | openai | `gpt-5.5` | **59.7** | 831 | off | 512 | $0.0931 | 5/5 |
+| 18 | fireworks | `accounts/fireworks/models/kimi-k2p6` | **49.2** | 825 | off | 512 | $0.0125 | 5/5 |
+| 19 | fireworks | `accounts/fireworks/models/deepseek-v4-pro` | **38.6** | 5604 | off | 512 | $0.0110 | 5/5 |
+| 20 | gemini | `gemini-3.1-pro-preview` | **3.8** | 5417 | low ⚠️ | 21 | $0.0018 | 5/5 |
+| — | deepseek | `deepseek-v4-pro` | failed | — | — | — | — | 0/5 |
 
-_Total cost of this run: **$0.5378**._
+_Total cost of this run: **$0.5425**._
 
 <!-- BENCHMARK:END -->
 
